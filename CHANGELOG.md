@@ -4,6 +4,14 @@ All notable changes to the `@exhaustive-ui/*` packages. They are released togeth
 
 Each version also has a [GitHub release](https://github.com/e-xiste/exhaustive-ui/releases). The [update guide](https://exhaustive-ui.com/migration/update) explains how to move between versions.
 
+## 22.23.0 (2026-12-19)
+
+A new Gantt component: automatic scheduling on a working calendar, the critical path, a keyboard equivalent for every drag, 10,000 virtualized tasks, and PNG and Excel exports, with no dependency.
+
+### Features
+
+- **gantt:** new Gantt component, a dependency-free project planning chart: a task tree beside a timeline with summary tasks and milestones, the four dependency types with lags, automatic scheduling on a working calendar with the weekend of the locale and holidays, the critical path, drag, resize and progress snapped to working days with a keyboard equivalent for each, dependencies created by drag or from a dialog, undo and redo, day, week, month and quarter scales, rows and timeline virtualized for 10,000 tasks, and PNG and Excel exports. Its scheduling engine is exported on its own as `scheduleGantt`.
+
 ## 22.22.1 (2026-12-11)
 
 ### Bug Fixes
